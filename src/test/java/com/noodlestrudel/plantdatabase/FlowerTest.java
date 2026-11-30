@@ -19,11 +19,11 @@ class FlowerTest {
         // Test that Flower can be instantiated and inherits AbstractPlant getters correctly
         assertNotNull(flower, "Flower should be instantiable.");
         assertEquals("Rose", flower.getName());
-        assertEquals("Full Sun", flower.getLightNeed());
-        assertEquals("Loam", flower.getSoilNeed());
-        assertEquals("Moderate", flower.getWaterNeed());
-        assertEquals("Warm", flower.getTempNeed());
-        assertEquals("Medium", flower.getHumidityNeed());
+        assertEquals("Full Sun", flower.getLight());
+        assertEquals("Loam", flower.getSoil());
+        assertEquals("Moderate", flower.getWater());
+        assertEquals("Warm", flower.getTemp());
+        assertEquals("Medium", flower.getHumidity());
     }
 
     @Test

@@ -5,6 +5,18 @@ public class Flower extends AbstractPlant{
   private final String season;
   private final int petalCount;
 
+  /**
+   * Constructor for the Flower class.
+   * @param myName Name of the flower.
+   * @param myLight Light need for the flower.
+   * @param mySoil Soil need for the flower.
+   * @param myWater Water need for the flower.
+   * @param myTemp Comfortable temperature for the flower.
+   * @param myHumidity Humidity need for the flower.
+   * @param petalColor Color of the petals.
+   * @param season Peak bloom season for the flower.
+   * @param petalCount Number of petals per flower.
+   */
   public Flower(
       String myName, String myLight, String mySoil,
       String myWater, String myTemp, String myHumidity,

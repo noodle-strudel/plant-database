@@ -12,6 +12,24 @@ public class Main {
         "Blue",
         "Spring",
         1000);
-    System.out.println(myFlower);
+    Vegetable myVegetable = new Vegetable(
+        "Corn",
+        "Full sun",
+        "Well drained, pH 5.8-7.0",
+        "Even moisture, not soggy",
+        "Warm",
+        "Medium",
+        "Summer",
+        "Sweet",
+        "before and during the growth spurt",
+        "3-11"
+    );
+
+    Garden myGarden = new Garden("Backyard");
+    myGarden.addPlant(myFlower);
+    myGarden.addPlant(myVegetable);
+
+    System.out.println(myGarden);
+
   }
 }

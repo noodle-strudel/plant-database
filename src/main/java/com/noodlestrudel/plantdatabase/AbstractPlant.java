@@ -54,23 +54,23 @@ public abstract class AbstractPlant implements Serializable {
     return name;
   }
 
-  public String getLightNeed() {
+  public String getLight() {
     return lightNeed;
   }
 
-  public String getSoilNeed() {
+  public String getSoil() {
     return soilNeed;
   }
 
-  public String getWaterNeed() {
+  public String getWater() {
     return waterNeed;
   }
 
-  public String getTempNeed() {
+  public String getTemp() {
     return tempNeed;
   }
 
-  public String getHumidityNeed() {
+  public String getHumidity() {
     return humidityNeed;
   }
 }
